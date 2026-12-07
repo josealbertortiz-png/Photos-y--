@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formuñario</title>
+    <style>
+        h1 {font-family: Arial, Helvetica, sans-serif;
+            font-size: 25px;
+            color: brown;}
+        label{ font-family: Arial, Helvetica, sans-serif;
+            font-size: 18px;}
+        body{background-color: antiquewhite;}
+        legend {font-family: Georgia, 'Times New Roman', Times, serif;
+           font-size: 21px; }
+    </style>
+</head>
+<body>
+    <h1>Formulario de información</h1>
+    <form action="formulario.php" method="post">
+    <fieldset>
+        <legend>Sus datos</legend>
+          <p>  <label for=”Nom”>Nombre y Apellidos:</label> 
+            <input type="text" maxlength="50" name="Nombre" required
+            placeholder="Escriba su nombre completo" autofocus>
+        </p>
+          <p> <label for=”contraseña”>Contraseña:</label>
+            <input type="password" maxlength="8" name="Contraseña" required
+            >
+        </p>
+        </p> <label for="Usuario ">Usuario:</label>
+            <input type="text" maxlength="10" name="usuario" required placeholder="Anónimo" disabled>
+        </p>
+        
+            <h2>Nivel</h2>
+            <label for="profesional">Profesional</label>
+               <input type="radio" value="PR"  id="Profesional" name="Nivel" >
+            <p></p><label for="Avanzado">Avanzado</label>
+               <input type="radio" value="A" checked id="avanzado" name="Nivel">
+            <p></p><label for="Principiante">Principiante</label>
+              <input type="radio" value="p" id="Principiante" name="Nivel">
+            </fieldset>
+           Nacionalidad:<select name="Nacionalidad" id="Nacionalidad">Nacionalidad
+                <option value="Española">Española</option>
+                <option value="Unión Europea">Unión Europea</option>
+                <option value="No Europea">No Europea</option>
+            </select>
+           <p></p>Descripción:   <textarea name="Descripción" id="Descripción" rows="5" cols="50"></textarea>
+           <p><input type="checkbox" name="Recibir información" checked id="recibir información">Deseo recibir información sobre novedades y ofertas</p>
+           <p><input type="checkbox" name="Declaración" id="">Declaro haber leído y aceptar las condiciones generales del programa y la normativa sobre protección de datos</p>
+           <p>Adjuntar foto: <input type="file" name="foto" id="foto">
+
+           </p>
+           <p>
+            <input type="submit" name="Enviar" id="Enviar">
+            <input type="reset" name="Borrar" id="Borrar">
+        </p>
+        </form>
+</body>
+</html>
